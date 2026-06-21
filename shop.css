@@ -1,0 +1,199 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: sans-serif;
+}
+body{
+    overflow-x: hidden;
+}
+header{
+    background: #346b4b;
+    color: white;
+    padding: 10px 100px 80px;
+}
+nav{
+    display: grid;
+    grid-template-columns: 1fr 2fr 100px;
+    padding: 5px 0;
+    /*justify-content: aligné l'ensemble de la grille horizontalement à son conteneur
+    align-content: aligné l'ensemble de la grille verticale à son conteneur*/
+    /*place-items = raccourci pour justify-items + align-items*/
+    /*justify-items: center;  /*mitovy @justify-content raha @flex */
+    align-items: center; /*mitovy @align-items raha @flex*/
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 6%;
+    font-size: 18px;
+}
+nav ul a{
+    text-decoration: none;
+    color: white;
+    padding-bottom: 5px;
+}
+nav ul a:hover{
+    border-bottom: 2px solid rgb(238, 223, 8);
+}
+nav .icon{
+    display: flex;
+    justify-content: end;
+    gap: 15%;
+}
+.hero{
+    position: relative;
+}
+.hero .info{
+    padding: 80px 0;
+}
+.hero .info h1{
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+/*fin header*/
+.shop{
+    background: rgb(235, 235, 235);
+    padding: 120px 100px;
+}
+/*material*/
+.shopParent{
+    margin: 30px 0;
+}
+.shop .shopParent{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    column-gap: 20px;
+    row-gap: 20px;
+}
+.shop .shopParent .cart{
+    justify-items: center;
+    text-align: center;
+    position: relative;
+    z-index: 10;
+    transition: .3s;
+}
+.shop .shopParent .cart img{
+    width: 100%;
+    z-index: 10;
+    transition: .3s;
+}
+.shop .shopParent .cart .icon{
+    opacity: 0;
+    transition: .3s;
+    z-index: 10;
+}
+.shop .shopParent .cart::after{
+    content: "";
+    position: absolute;
+    bottom: 0;
+    transform: translate(-50%,0);
+    left: 50%;
+    width: 100%;
+    height: 0;
+    background: rgba(64, 240, 196, 0.322);
+    border-radius: 20px;
+    z-index: -1;
+    transition: .3s;
+}
+.shop .shopParent .cart:hover .icon{
+    transform: translate(0, 20px);
+    opacity: 1;
+}
+.shop .shopParent .cart:hover::after{
+    height: 80%;
+}
+.shop .shopParent .cart:hover img{
+    transform: translate(0, -20px);
+}
+
+.shop .shopParent .cart p, .shop .shopParent .cart h3{
+    margin: 15px 0;
+}
+/*footer*/
+footer{
+    margin: auto;
+    padding: 40px 100px;
+    position: relative;
+}
+footer h1, footer h2{
+    color: #346b4b;
+}
+footer form {
+    width: 80%;
+    padding: 15px 0 50px;
+    display: flex;
+    align-items: center;
+}
+footer form input{
+    width: 28%;
+    font-size: 15px;
+    padding: 15px;
+    border: 1px solid rgb(145, 145, 145);
+    border-radius: 10px;
+    margin-right: 15px;
+}
+footer form button{
+    width: 50px;
+    height: 50px;
+    color: white;
+    background: #346b4b;
+    border-radius: 10px;
+    border: none;
+}
+footer ul li, a{
+    list-style: none;
+    text-decoration: none;
+    color: black;
+    margin-bottom: 5px;
+}
+footer .newsletter h2{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+footer .parentInfo{
+    width: 95%;
+    margin-top: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+footer .parentInfo p, footer ul li{
+    max-width: 200px;
+    line-height: 1.6;
+}
+footer .reseauInfo{
+    width: 100%;
+    margin-top: 8px;
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: start;
+    gap: 20px;
+}
+footer .reseauInfo div{
+    background: rgb(218, 218, 218);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer .copy{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0;
+}
+footer .footerImg{
+    position: absolute;
+    top: -140px;
+    right: 80px;
+}
+footer .footerImg img{
+    width: 400px;
+    height: auto;
+}

@@ -1,0 +1,247 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: sans-serif;
+}
+body{
+    overflow-x: hidden;
+}
+header{
+    background: #346b4b;
+    color: white;
+    padding: 10px 100px 80px;
+}
+nav{
+    display: grid;
+    grid-template-columns: 1fr 2fr 100px;
+    padding: 5px 0;
+    /*justify-content: aligné l'ensemble de la grille horizontalement à son conteneur
+    align-content: aligné l'ensemble de la grille verticale à son conteneur*/
+    /*place-items = raccourci pour justify-items + align-items*/
+    /*justify-items: center;  /*mitovy @justify-content raha @flex */
+    align-items: center; /*mitovy @align-items raha @flex*/
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 6%;
+    font-size: 18px;
+}
+nav ul a{
+    text-decoration: none;
+    color: white;
+    padding-bottom: 5px;
+}
+nav ul a:hover{
+    border-bottom: 2px solid rgb(238, 223, 8);
+}
+nav .icon{
+    display: flex;
+    justify-content: end;
+    gap: 15%;
+}
+.hero{
+    position: relative;
+}
+.hero .info{
+    padding: 80px 0;
+}
+.hero .info h1{
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+/*fin header*/
+/*checkout*/
+.checkout{
+    background: rgb(235, 235, 235);
+    padding: 120px 100px;
+}
+.checkout h2{
+    font-size: 25px;
+    margin: 20px 0;
+}
+.checkout .cliquable{
+    color: gray;
+    width: 100%;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid gray;
+    margin: 10px 0;
+}
+.checkout form{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    column-gap: 20px;
+}
+.checkout  a{
+    text-decoration: underline;
+}
+.checkout .box{
+    background-color: white;
+    padding: 35px;
+    border: 1px solid gray;
+    margin: 30px 0;
+}
+.checkout form label{
+    /* display: inline-block; */
+    font-size: 14px;
+    /* margin: 8px 0; */
+}
+.checkout form input,.checkout form select, .checkout form textarea{
+    width: 100%;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 8px 0;
+    /* resize: none; manala nle truc kely fi-redimenssionnena width/height @ textarea */
+}
+.checkout form input[type="checkbox"]{
+    width: fit-content;
+}
+.checkout form input[type="file"]{
+    display: none;
+}
+/* .checkout form input[type="number"]{
+    -moz-appearance: textfield; manafina nle barre incrementation sy decr hoan firefox
+    -webkit-appearance: none; chrome/safari
+} */
+.checkout form select{
+    appearance: none; /*manala nle fleche kely à droite @ select*/
+    -webkit-appearance: none; /*pout safari/chrome*/
+    -moz-appearance: none; /*pour firefox*/
+}
+.checkout form .filePerso{
+    display: block;
+    border-radius: 10px;
+    padding: 22px 0;
+    margin: 8px 0;
+    width: 100%;
+    border: 1px solid gray;
+}
+.checkout form .grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 10px;
+}
+.checkout button{
+    padding: 10px 20px;
+    margin: 8px 0;
+    border: none;
+    background: black;
+    border-radius: 25px;
+    color: white;
+    font-weight: 600;
+    font-size: 16px;
+}
+.checkout form .grid2{
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    column-gap: 2%;
+}
+.checkout table{
+    border-collapse: collapse;
+    width: 100%;
+    text-align: left;
+    margin-bottom: 30px;
+}
+.checkout table thead tr{
+    border-bottom: 2px solid black;
+}
+.checkout table tbody tr,.checkout table tfoot tr{
+    border-bottom: 1px solid black;
+}
+.checkout table td, .checkout table th{
+    padding: 15px 0;
+}
+.checkout table tfoot{
+    font-weight: bold;
+}
+
+/*footer*/
+footer{
+    margin: auto;
+    padding: 40px 100px;
+    position: relative;
+}
+footer h1, footer h2{
+    color: #346b4b;
+}
+footer form {
+    width: 80%;
+    padding: 15px 0 50px;
+    display: flex;
+    align-items: center;
+}
+footer form input{
+    width: 28%;
+    font-size: 15px;
+    padding: 15px;
+    border: 1px solid rgb(145, 145, 145);
+    border-radius: 10px;
+    margin-right: 15px;
+}
+footer form button{
+    width: 50px;
+    height: 50px;
+    color: white;
+    background: #346b4b;
+    border-radius: 10px;
+    border: none;
+}
+footer ul li, a{
+    list-style: none;
+    text-decoration: none;
+    color: black;
+    margin-bottom: 5px;
+}
+footer .newsletter h2{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+footer .parentInfo{
+    width: 95%;
+    margin-top: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+footer .parentInfo p, footer ul li{
+    max-width: 200px;
+    line-height: 1.6;
+}
+footer .reseauInfo{
+    width: 100%;
+    margin-top: 8px;
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: start;
+    gap: 20px;
+}
+footer .reseauInfo div{
+    background: rgb(218, 218, 218);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer .copy{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0;
+}
+footer .footerImg{
+    position: absolute;
+    top: -140px;
+    right: 80px;
+}
+footer .footerImg img{
+    width: 400px;
+    height: auto;
+}

@@ -1,0 +1,263 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    font-family: sans-serif;
+}
+body{
+    overflow-x: hidden;
+}
+header{
+    background: #346b4b;
+    color: white;
+    padding: 10px 100px 80px;
+}
+nav{
+    display: grid;
+    grid-template-columns: 1fr 2fr 100px;
+    padding: 5px 0;
+    /*justify-content: aligné l'ensemble de la grille horizontalement à son conteneur
+    align-content: aligné l'ensemble de la grille verticale à son conteneur*/
+    /*place-items = raccourci pour justify-items + align-items*/
+    /*justify-items: center;  /*mitovy @justify-content raha @flex */
+    align-items: center; /*mitovy @align-items raha @flex*/
+}
+nav ul{
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 6%;
+    font-size: 18px;
+}
+nav ul a{
+    text-decoration: none;
+    color: white;
+    padding-bottom: 5px;
+}
+nav ul a:hover{
+    border-bottom: 2px solid rgb(238, 223, 8);
+}
+nav .icon{
+    display: flex;
+    justify-content: end;
+    gap: 15%;
+}
+.hero{
+    position: relative;
+}
+.hero .info{
+    padding: 80px 0;
+}
+.hero .info h1{
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+.hero .info p{
+    max-width: 400px;
+    line-height: 2;
+    margin: 25px 0;
+}
+.hero .info button{
+    margin-top: 15px;
+    padding: 10px;
+    border-radius: 20px;
+    outline: none;
+    width: 100px;
+}
+.hero .info .btn1{
+    border: none;
+    color: black;
+    background: rgb(238, 223, 8);
+}
+.hero .info .btn2{
+    color: white;
+    background: transparent;
+    border: 1px solid white;
+}
+.boxImg{
+    width: 50%;
+    position: absolute;
+    right: 0;
+    top: 0;
+}
+.boxImg .img1{
+    position: absolute;
+    right: 20px;
+    top: 95px;
+}
+.boxImg .img2{
+    position: absolute;
+    right: -20px;
+    top: 55px;
+}
+/*fin header*/
+
+/*blog*/
+.blog{
+    background: rgb(235, 235, 235);
+    padding: 120px 100px;
+}
+.blog .parentCart{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 20px;
+}
+.blog .parentCart .cart{
+    margin-bottom: 20px;
+    border-radius: 20px;
+}
+.blog .parentCart .cart img{
+    width: 100%;
+    border-radius: 20px;
+}
+.blog .parentCart .cart p{
+    font-size: 15px;
+    margin: 10px 0 20px;
+}
+.blog .parentCart .cart span{
+    font-weight: 600;
+}
+/*testimonials*/
+.testimonials{
+    width: 60%;
+    height: 70vh;
+    margin: auto;
+    margin-top: 150px;
+    text-align: center;
+    position: relative;
+}
+.testimonials h1, .testimonials p{
+    margin-bottom: 25px;
+}
+.testimonials img{
+    width: 100px;
+    height: auto;
+    border-radius: 50%;
+    margin-bottom: 25px;
+}
+.testimonials .sp span{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: rgb(173, 173, 173);
+    font-size: 25px;
+    font-weight: 700;
+    position: absolute;
+    cursor: pointer;
+}
+.testimonials .prev{
+    top: 50%;
+    left: -15%;
+}
+.testimonials .next{
+    top: 50%;
+    right: -15%;
+}
+.testimonials .point{
+    margin: auto;
+    margin-top: 50px;
+    width: 75px;
+    display: flex;
+    justify-content: space-between;
+}
+.testimonials .point .pt{
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background: rgb(173, 173, 173);
+    cursor: pointer;
+}
+.testimonials .point .pt:nth-child(2){
+    background: rgb(27, 27, 27);
+}
+/*fin blog*/
+
+/*footer*/
+footer{
+    margin: auto;
+    padding: 40px 100px;
+    position: relative;
+}
+footer h1, footer h2{
+    color: #346b4b;
+}
+footer form {
+    width: 80%;
+    padding: 15px 0 50px;
+    display: flex;
+    align-items: center;
+}
+footer form input{
+    width: 28%;
+    font-size: 15px;
+    padding: 15px;
+    border: 1px solid rgb(145, 145, 145);
+    border-radius: 10px;
+    margin-right: 15px;
+}
+footer form button{
+    width: 50px;
+    height: 50px;
+    color: white;
+    background: #346b4b;
+    border-radius: 10px;
+    border: none;
+}
+footer ul li, a{
+    list-style: none;
+    text-decoration: none;
+    color: black;
+    margin-bottom: 5px;
+}
+footer .newsletter h2{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+footer .parentInfo{
+    width: 95%;
+    margin-top: 8px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+footer .parentInfo p, footer ul li{
+    max-width: 200px;
+    line-height: 1.6;
+}
+footer .reseauInfo{
+    width: 100%;
+    margin-top: 8px;
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: start;
+    gap: 20px;
+}
+footer .reseauInfo div{
+    background: rgb(218, 218, 218);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+footer .copy{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 10px 0;
+}
+footer .footerImg{
+    position: absolute;
+    top: -140px;
+    right: 80px;
+}
+footer .footerImg img{
+    width: 400px;
+    height: auto;
+}
